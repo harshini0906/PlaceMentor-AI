@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#F8FAFC;
+}
+
+.page{
+    display:flex;
+    min-height:100vh;
+}
+
+.main{
+    flex:1;
+    padding:35px;
+}
+
+.card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 35px rgba(37,99,235,.18);
+
+}
+
+.primary-btn{
+
+    background:#2563EB;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 25px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.primary-btn:hover{
+
+    background:#1E40AF;
+
+}
+
+input,select{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #D1D5DB;
+
+    border-radius:10px;
+
+    outline:none;
+
+}
+
+h1{
+
+    color:#1E3A8A;
+
+}
+
+h2{
+
+    color:#1F2937;
+
+}
+
+p{
+
+    color:#6B7280;
+
+}
+
+.input{
+    width:100%;
+    padding:14px;
+    border:1px solid #D1D5DB;
+    border-radius:10px;
+    outline:none;
+    margin-top:8px;
+    font-size:15px;
+    transition:0.3s;
+}
+
+.input:focus{
+    border-color:#2563EB;
+    box-shadow:0 0 8px rgba(37,99,235,.25);
+}
+
+.primary-btn{
+    background:#2563EB;
+    color:white;
+    border:none;
+    padding:14px 22px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.primary-btn:hover{
+    background:#1D4ED8;
+    transform:translateY(-2px);
+}
